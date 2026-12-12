@@ -12,7 +12,7 @@ The repository includes the Python solutions, corresponding input files, and a s
 
 ![Advent of Code 2026!](day%2012/day12_part2.png)
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```text
 advent-of-code-2026/
@@ -37,9 +37,9 @@ advent-of-code-2026/
 └── README.md
 ```
 
-Each day has its own folder containing the solution scripts and input file, making it easier to navigate and explore individual challenges.
+Each day has its own folder containing the solution scripts and input file, making it easier to navigate and explore individual challenges.Each day's input file contains the data used by its corresponding solution scripts, keeping the challenge data separate from the implementation.
 
-## 🧩 Challenges & Approaches
+## Challenges & Approaches
 
 A brief look at the problems and the techniques used to solve them.
 
@@ -79,34 +79,9 @@ Combined BFS with the Hungarian algorithm for assignment optimization, followed 
 **Day 12 – Recursive Maze Solving**
 
 Worked with hierarchical mazes, combining BFS, Dijkstra's algorithm and recursion to calculate paths across different levels.
+Part 1 is implemented in Python, while the Part 2 completion is documented through the included screenshot.
 
-
-
-## 🛠️ Technologies & Concepts
-
-**Language:** Python
-
-**Libraries:**
-- `collections`
-- `heapq`
-- `itertools`
-- `math`
-- `re`
-- `pathlib`
-- `SymPy`
-- `PySAT`
-
-**Concepts explored:**
-- Data structures and frequency analysis
-- Modular arithmetic and bit manipulation
-- Graphs, BFS and shortest-path algorithms
-- Greedy algorithms and state-space exploration
-- A* search and assignment optimization
-- Constraint propagation and SAT solving
-- Linear algebra and symbolic computation
-- Recursion, memoization and interval processing
-
-## 🎄 Final Thoughts
+## Final Thoughts
 
 Completing Advent of Code 2026 was a challenging but rewarding experience.
 
